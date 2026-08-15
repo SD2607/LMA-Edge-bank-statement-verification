@@ -27,6 +27,4 @@ Files of interest
 - `src/renderer/ui`: React components with Upload → Analysis → Loan Inputs → Result flow.
 - `samples/sample_statement.csv`: example CSV for testing.
 
-Notes
-- The AI prompt is built to include only computed facts; integrate your LLM client (OpenAI, etc.) and pass the prompt verbatim to get a natural-language explanation.
-- The app currently stores data in-memory; add SQLite persistence (e.g., `better-sqlite3`) if persistent storage is needed.
+
