@@ -1,4 +1,4 @@
-Loan Affordability Electron + React (
+
 
 Quick start
 
